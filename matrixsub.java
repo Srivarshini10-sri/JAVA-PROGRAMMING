@@ -35,11 +35,10 @@ public class matrixsub {
         System.out.println("SUBTRACTION RESULT : ");
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
-                System.out.print(C[i][j] + " ");
+                System.out.print(C[i][j] + "  ");
             }
             System.out.println();
         }
         sc.close();
-
     }
 }
