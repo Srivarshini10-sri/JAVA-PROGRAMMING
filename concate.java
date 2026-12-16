@@ -1,0 +1,16 @@
+public class concate {
+    public static void main(String[] args) {
+        String name1 = "JAVA";
+        String name2 = "PYHTON";
+        String name3 = "WELCOME";
+        String name4 = name1 + " " + name2;
+
+        System.out.println(name4);
+        String result = name3.concat(" to C++ programming ");
+        System.out.println(result);
+
+        int age = 21;
+        String n1 = "20";
+        System.out.println(age + n1);
+    }
+}
