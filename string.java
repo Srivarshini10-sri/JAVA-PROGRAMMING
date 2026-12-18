@@ -6,6 +6,5 @@ public class string {
 
         System.out.println(s1 == s2);
         System.out.println(s1 == s3);
-
     }
 }
