@@ -1,34 +1,58 @@
-public class Vehicle {
-    String brand = "MAHINDRA";
+class Vehicle {
+    String brand;
+    int speed;
 
-    void displayVehicle() {
-        System.out.println("BRAND : " + brand);
+    Vehicle(String b, int s) {
+        brand = b;
+        speed = s;
+    }
+
+    void displayDetails() {
+        System.out.println("Brand: " + brand);
+        System.out.println("Speed: " + speed);
     }
 }
 
 class Car extends Vehicle {
-    String model = "THAR";
+    int numberOfDoors;
 
-    void displayCar() {
-        System.out.println("MODEL : " + model);
+    Car(String b, int s, int d) {
+        super(b, s);
+        numberOfDoors = d;
+    }
+
+    @Override
+    void displayDetails() {
+        System.out.println("Car Details:");
+        super.displayDetails();
+        System.out.println("Number of Doors: " + numberOfDoors);
     }
 }
 
-class Thar extends Car {
-    int seating = 4;
+class Bike extends Vehicle {
+    String bikeType;
 
-    void displayThar() {
-        System.out.println("SEATING : " + seating);
+    Bike(String b, int s, String t) {
+        super(b, s);
+        bikeType = t;
+    }
+
+    @Override
+    void displayDetails() {
+        System.out.println("Bike Details:");
+        super.displayDetails();
+        System.out.println("Bike Type: " + bikeType);
     }
 }
 
-class Main7 {
+class Main {
     public static void main(String[] args) {
-        Thar e = new Thar();
-        e.displayVehicle();
-        e.displayCar();
-        e.displayThar();
+        Car c = new Car("Toyota", 180, 4);
+        Bike b = new Bike("Yamaha", 120, "Sports");
+
+        c.displayDetails();
+        System.out.println();
+
+        b.displayDetails();
     }
 }
-
-
