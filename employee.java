@@ -1,24 +1,17 @@
+import java.util.*;
+
 public class employee {
-    private int salary = 300000;
-    int age = 20;
-    protected String dept = "AI&DS";
-    public String name = "VARSHINI";
-
-    public void displayDetails() {
-        System.out.println(salary);
-        System.out.println(age);
-        System.out.println(dept);
-        System.out.println(name);
-
-    }
-}
-
-class main1 {
     public static void main(String[] args) {
-        employee e = new employee();
-        e.displayDetails();
-        System.out.println("NAME : " + e.name);
-        System.out.println("AGE : " + e.age);
-        System.out.println("DEPARTMENT : " + e.dept);
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Integer> salary = new ArrayList<>();
+        System.out.println("Enter 5 salaries:");
+        for (int i = 0; i < 5; i++) {
+            salary.add(sc.nextInt());
+        }
+        System.out.println("All salaries: " + salary);
+        System.out.println("Number of salaries: " + salary.size());
+        System.out.println("25000 exists: " + salary.contains(25000));
+        salary.set(0, 30000);
+        System.out.println("Updated salaries: " + salary);
     }
 }
